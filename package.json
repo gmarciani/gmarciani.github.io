@@ -29,7 +29,7 @@
     "prod": "hugo --gc --minify --baseURL ${BASE_URL:-https://gmarciani.github.io/}"
   },
   "devDependencies": {
-    "@fontsource/montserrat": "5.x",
+    "@fontsource/montserrat": "6.x",
     "@fortawesome/fontawesome-free": "7.x",
     "ansi-colors": "4.x",
     "del": "8.x",
